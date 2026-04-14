@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 838 125" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1,0,0,1,-1181.527507,-437.5)">
+        <g transform="matrix(0.644006,0,0,0.515966,-380.850867,0)">
+            <g id="pinggirjurang-logo-with-text">
+                <g id="pinggirjurang-logo" transform="matrix(0.388195,0,0,0.484528,2328.981412,726.792566)">
+                    <g id="background" transform="matrix(0.953039,0,0,1.20312,93.406593,-123.384483)">
+                        <ellipse cx="426.628" cy="518.14" rx="262.319" ry="207.793"/>
+                    </g>
+                    <g id="pinggirjurang" transform="matrix(1.045651,0,0,1.104079,77.08359,-23.233307)">
+                        <path d="M237.093,473.909C237.093,386.429 312.084,315.406 404.453,315.406C496.821,315.406 571.813,386.429 571.813,473.909C571.813,561.39 496.821,632.412 404.453,632.412C358.269,632.412 316.429,614.657 286.135,585.966L404.453,473.909L237.093,473.909ZM286.135,585.966L237.093,632.412L237.093,473.909C237.093,517.649 255.841,557.275 286.135,585.966Z" style="fill:rgb(255,240,86);"/>
+                    </g>
+                </g>
+                <g id="pinggirjurang-text" transform="matrix(1.55278,0,0,1.938114,424.062998,32.753817)">
+                    <g transform="matrix(83.333333,0,0,83.333333,2130.130428,506.639381)">
+                    </g>
+                    <text x="1419.885px" y="506.639px" style="font-family:'Futura-Medium', 'Futura', sans-serif;font-weight:500;font-size:83.333px;stroke:white;stroke-width:1px;">inggir<tspan x="1639.286px 1660.038px 1705.448px 1736.047px 1786.014px " y="506.639px 506.639px 506.639px 506.639px 506.639px ">juran</tspan>g.studio</text>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

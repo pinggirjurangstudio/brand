@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 500 500" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1,0,0,1,-250,-250)">
+        <g transform="matrix(0.482838,0,0,0.5,0,0)">
+            <g id="pinggirjurang-logo" transform="matrix(2.071087,0,0,2,0,-0)">
+                <g id="background" transform="matrix(0.953039,0,0,1.20312,93.406593,-123.384483)">
+                    <ellipse cx="426.628" cy="518.14" rx="262.319" ry="207.793"/>
+                </g>
+                <g id="pinggirjurang" transform="matrix(1.045651,0,0,1.104079,77.08359,-23.233307)">
+                    <path d="M237.093,473.909C237.093,386.429 312.084,315.406 404.453,315.406C496.821,315.406 571.813,386.429 571.813,473.909C571.813,561.39 496.821,632.412 404.453,632.412C358.269,632.412 316.429,614.657 286.135,585.966L404.453,473.909L237.093,473.909ZM286.135,585.966L237.093,632.412L237.093,473.909C237.093,517.649 255.841,557.275 286.135,585.966Z" style="fill:rgb(255,240,86);"/>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
