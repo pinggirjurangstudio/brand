@@ -1,5 +1,15 @@
 # Brand assets, logos, and style guides [![CC BY-SA 4.0][cc-by-sa-shield]][cc-by-sa]
 
+## Fonts
+
+- [m6x11](https://managore.itch.io/m6x11) by [Daniel Linssen](https://managore.itch.io/)
+
+## Colors
+
+- white: #FFFFFF
+- black: #000000
+- yellow: #FFF056
+
 ## License
 
 This repository is licensed under a
