@@ -2,7 +2,9 @@
 
 ## Fonts
 
-- [m6x11](https://managore.itch.io/m6x11) by [Daniel Linssen](https://managore.itch.io/)
+- Futuristic: [Jura](https://fonts.google.com/specimen/Jura)
+- Retro: [VT323](https://fonts.google.com/specimen/VT323)
+- Code: [Fira Code](https://fonts.google.com/specimen/Fira+Code)
 
 ## Colors
 
